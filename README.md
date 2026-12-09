@@ -50,7 +50,7 @@ The robot runs a continuous **Sense → Decide → Act** control loop:
 [DECIDE] Compare distance against clear / caution / critical thresholds
   │
   ▼
-[ACT] Drive stepper (A4988), angle steering servo, & toggle warning LED
+[ACT] Drive stepper (A4988) & angle steering servo
 ```
 
 ## Explain-It Checkpoints
