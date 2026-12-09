@@ -30,8 +30,7 @@ For the final Week 4 build, I designed an autonomous obstacle-avoiding robot bra
   * **Sonar Servo:** Sweeps the HC-SR04 sensor across an arc to scan for obstacles.
   * **Steering Servo:** Adjusts turning direction dynamically based on obstacle position.
   * **Drive System:** Stepper motor controlled via an **A4988** driver (`STEP=10`, `DIR=11`, `EN=12`), advancing in step bursts at higher or lower pulse rates (`delay_us`) or reversing (`35` steps) based on ultrasonic distance thresholds, paired with a separate steering servo (`servo_dir`).
-  * **Status Indicator:** Proximity warning LED.
-
+  
 ---
 
 ## How It Works
