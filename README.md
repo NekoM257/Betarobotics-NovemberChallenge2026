@@ -5,19 +5,23 @@ Embedded robotics challenge (BetaLab Build Series – Month 2: Wire It) built in
 
 * **Week 1 – Hello Hardware (GPIO & Toggle Button):** [Open in Wokwi](https://wokwi.com/projects/479972096187121665)  
   Digital I/O fundamentals on the Raspberry Pi Pico. Implements LED blinking with adjustable timing and a push-button toggle switch with stable logic states.Digital and analog input/output fundamentals on the Raspberry Pi Pico. Adjusts one LED with a potentiometer while a single push button drives two LEDs with distinct behaviors: one toggles on and off per press, and the other stays lit only while the button is held down.
-![nov26-week1](gifs/nov26-week1.gif)
-
+  
+  <img src="gifs/nov26-week1.gif" width="60%"/>
 
 * **Week 2 – Sense the World (HC-SR04 Ultrasonic Sensor):** [Open in Wokwi](https://wokwi.com/projects/480606476414458881)  
   Real-time distance measurement using an HC-SR04 ultrasonic sensor. Triggers acoustic pulses, measures echo time-of-flight to compute distance in centimeters, and activates a warning LED when an object is closer than 20 cm.
-![nov26-week2](gifs/nov26-week2.gif)
+  
+  <img src="gifs/nov26-week2.gif" width="60%"/>
 
 * **Week 3 – Make It Move (PWM Servo Control):** [Open in Wokwi](https://wokwi.com/projects/481077059596756993)  
-  Pulse-Width Modulation (PWM) servo control at 50 Hz using angle-mapping code from Random Nerd Tutorials, extended with my own potentiometer control across 0°–180°. 
-![nov26-week3](gifs/nov26-week3.gif)
+  Pulse-Width Modulation (PWM) servo control at 50 Hz using angle-mapping code from Random Nerd Tutorials, extended with my own potentiometer control across 0°–180°.
+
+  <img src="gifs/nov26-week3.gif" width="60%"/>
+  
 * **Week 4 – Build a Robot Brain (Closed-Loop Sonar Robot):** [Open in Wokwi](https://wokwi.com/projects/482340254617722881)  
   Full autonomous obstacle-avoidance system combining a servo-mounted HC-SR04 radar sweep, live SSD1306 OLED telemetry display, steering servo control, proximity LED alert, and an A4988-driven stepper motor inside a continuous *Sense → Decide → Act* loop.
-![nov26-week4](gifs/nov26-week4.gif)
+  
+  <img src="gifs/nov26-week4.gif" width="60%"/>
 ---
 
 ## What I Built
